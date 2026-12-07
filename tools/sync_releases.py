@@ -26,6 +26,8 @@ def main():
     assets = fetch_assets()
     problems, changed = [], False
     for key, d in data["downloads"].items():
+        if d.get("unpublished"):
+            continue
         a = assets.get((d["tag"], d["file"]))
         if not a:
             problems.append("%s: %s/%s is not on GitHub Releases" % (key, d["tag"], d["file"]))
