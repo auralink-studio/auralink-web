@@ -71,7 +71,8 @@
       "version": "1.0.0",
       "os": "Windows",
       "bytes": 11070538,
-      "sha256": "54781ffe85e1d0c0574b242d73221fbebca53d7889ead0ae321cccc6be9d2504"
+      "sha256": "54781ffe85e1d0c0574b242d73221fbebca53d7889ead0ae321cccc6be9d2504",
+      "unpublished": true
     },
     "hc-win": {
       "tag": "hc-v1.1.0",
