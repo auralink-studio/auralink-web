@@ -1,0 +1,5 @@
+# Ensure deterministic line endings across platforms / CI.
+# The CI "Site check" regenerates pages and fails if files differ.
+
+* text=auto eol=lf
+
