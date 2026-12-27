@@ -70,9 +70,8 @@
       "file": "Yuefu_v1.0.0_Windows.zip",
       "version": "1.0.0",
       "os": "Windows",
-      "bytes": 11070538,
-      "sha256": "54781ffe85e1d0c0574b242d73221fbebca53d7889ead0ae321cccc6be9d2504",
-      "unpublished": true
+      "bytes": 11070702,
+      "sha256": "df46c6e2c2c1fa7dd3f1bf7a3e504d40e62c8bdf615b481c93129413016ecaec"
     },
     "hc-win": {
       "tag": "hc-v1.1.0",
