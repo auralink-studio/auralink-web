@@ -16,6 +16,7 @@ Static marketing site for **AuraLink Studio**, a suite of desktop audio, metaphy
 | **Cadence** — real-time MIDI chord & scale studio | Windows, macOS | `products/cadence.html` | vi · en · zh |
 | **Zhiyin 知音 · Tri Âm** — perceptual EQ (Recover / Tame), Studio · Live · Master editions, VST3 | Windows | `products/zhiyin.html` | vi · en · zh |
 | **Yuefu 乐府 · Nhạc Phủ** — a sample instrument for 60 traditional instruments of China and Vietnam, VST3. Not yet priced, documents at `products/yuefu-docs.html` | Windows | `products/yuefu.html` | vi · en · zh |
+| **Score Master 曲谱大师 · Nhạc Phổ Đại Sư (Qupu)** — synchronized five-line staff & numbered JianPu notation engraving, VST3 & MIDI production studio, AI composition assistant | Windows | `products/qupu.html` | vi · en · zh |
 | **Huyền Cơ Tứ Trụ** — BaZi charting, Vietnamese UI | Windows | `products/huyenco-tutru.html` | vi · en |
 | **玄机八字 XuanJi BaZi** — BaZi charting, Chinese UI | Windows | `products/xuanji-bazi.html` | en · zh |
 | **Lửng Phù · BadgerTally** — protected video: one unlock ticket per viewing machine, tracing watermark | Windows, macOS | `products/badgertally.html` | vi · en · zh |
@@ -97,6 +98,7 @@ Download ids (`data-dl`) and their files:
 | `cadence-win` / `cd-mac` | Cadence | Windows x64 / macOS Intel |
 | `zy-win` | Zhiyin (Studio + Live + Master VST3) | Windows x64 |
 | `yf-win` | Yuefu 乐府 · Nhạc Phủ | Windows x64 |
+| `qp-win` | Score Master 曲谱大师 · Nhạc Phổ Đại Sư (Qupu) | Windows x64 |
 | `hc-win` | Huyền Cơ Tứ Trụ | Windows x64 |
 | `xj-win` | 玄机八字 XuanJi BaZi | Windows x64 |
 | `bt-win` / `bt-mac` | Lửng Phù · BadgerTally | Windows x64 / macOS 13+ Intel |
