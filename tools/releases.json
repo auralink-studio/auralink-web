@@ -73,6 +73,14 @@
       "bytes": 11070702,
       "sha256": "df46c6e2c2c1fa7dd3f1bf7a3e504d40e62c8bdf615b481c93129413016ecaec"
     },
+    "qp-win": {
+      "tag": "qp-v2.0.0",
+      "file": "Qupu_v2.0.0_Windows.zip",
+      "version": "2.0.0",
+      "os": "Windows",
+      "bytes": 75842708,
+      "sha256": "238c46ec55141fee427af6483312eb9593fb57a73b828bdd492e635e596c45b2"
+    },
     "hc-win": {
       "tag": "hc-v1.1.0",
       "file": "HuyenCoTuTru_Setup_v1.1.0.zip",
@@ -165,6 +173,14 @@
         "zy-win"
       ],
       "og": "zhiyin"
+    },
+    "products/qupu.html": {
+      "name": "Score Master · Qupu",
+      "category": "MultimediaApplication",
+      "downloads": [
+        "qp-win"
+      ],
+      "og": "qupu-{lang}"
     },
     "products/huyenco-tutru.html": {
       "name": "Huyền Cơ Tứ Trụ",

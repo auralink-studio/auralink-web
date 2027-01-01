@@ -30,6 +30,7 @@ for lang in ("vi", "en", "zh"):
     CARDS["ai-reaper-" + lang] = ("shot-ai-reaper-%s.webp" % lang, "ai-reaper-logo.webp", "#6cb6ff", "#4a78ff")
     CARDS["badgertally-" + lang] = ("shot-badgertally-%s.webp" % lang, "badgertally-logo.webp", "#f0a93c", "#e2334a")
     CARDS["tigertally-" + lang] = ("shot-tigertally-%s.webp" % lang, "tigertally-logo.webp", "#5fe3f2", "#1fa9c9")
+    CARDS["qupu-" + lang] = ("shot-qupu-%s.webp" % lang, "qupu-logo.webp", "#2ee6b8", "#0e9f7f")
 
 def rgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
@@ -104,7 +105,7 @@ def home():
     place(c, right, W - right.width - 20, 150)
     place(c, mid, (W - mid.width) // 2, 92)
     logos = ["auralink-logo.webp", "ai-reaper-logo.webp", "chroma-studio-logo.webp", "cadence-studio-logo.webp",
-             "zhiyin-logo.webp", "huyenco-tutru-logo.webp", "badgertally-logo.webp", "tigertally-logo.webp"]
+             "zhiyin-logo.webp", "qupu-logo.webp", "huyenco-tutru-logo.webp", "badgertally-logo.webp", "tigertally-logo.webp"]
     size, gap = 64, 18
     x = (W - (len(logos) * size + (len(logos) - 1) * gap)) // 2
     for f in logos:
